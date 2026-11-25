@@ -59,6 +59,14 @@ def get_specifier_list(row):
         return [specifier]
 
 
+def get_sector_model_paths(definitions, path):
+    parts = path.with_suffix('').parts
+    if len(parts) == 4 and parts[2] == 'OutputData':
+        sector = parts[3]
+        for model_definition in filter(lambda d: sector in d['sectors'], definitions['model']):
+            yield Path(*parts[:-1], model_definition['title'])
+
+
 def filter_rows(rows, simulation_round, product, category=None, sector=None):
     for row in rows:
         if 'simulation_rounds' not in row or simulation_round in row['simulation_rounds']:

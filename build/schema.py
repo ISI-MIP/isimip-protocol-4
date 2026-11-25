@@ -3,6 +3,7 @@ from pathlib import Path
 from utils import (
     filter_rows,
     get_commit_hash,
+    get_sector_model_paths,
     get_specifier_list,
     read_definitions,
     read_yaml_file,
@@ -18,12 +19,10 @@ setup_logs()
 
 def main():
     commit_hash = get_commit_hash()
-
     definitions = read_definitions()
 
     for schema_path in Path('schema').rglob('**/*.yaml'):
         schema_path_components = schema_path.with_suffix('').parts
-        output_path = (Path('output') / schema_path).with_suffix('.json')
 
         simulation_round = schema_path_components[1]
         product = schema_path_components[2]
@@ -68,7 +67,11 @@ def main():
                     properties['enum'] = list(set(enum))
 
         # write json schema
-        write_json(output_path, schema)
+        write_json(Path('output', schema_path).with_suffix('.json'), schema)
+
+        # write model specific json schema
+        for model_path in get_sector_model_paths(definitions, schema_path):
+            write_json(Path('output', model_path).with_suffix('.json'), schema)
 
 
 if __name__ == '__main__':

@@ -1,17 +1,16 @@
 import re
 from pathlib import Path
 
-from utils import get_commit_hash, read_yaml_file, setup_logs, write_json
+from utils import get_commit_hash, get_sector_model_paths, read_definitions, read_yaml_file, setup_logs, write_json
 
 setup_logs()
 
 
 def main():
     commit_hash = get_commit_hash()
+    definitions = read_definitions()
 
     for pattern_path in Path('pattern').rglob('**/*.yaml'):
-        output_path = (Path('output') / pattern_path).with_suffix('.json')
-
         # open and read pattern
         pattern = read_yaml_file(pattern_path)
 
@@ -20,7 +19,6 @@ def main():
         default_path_pattern = """
             (?P<simulation_round>[A-Za-z0-9]+)
             /(?P<product>[A-Za-z]+)
-            /(?P<sector>[a-z0-9-_]+)
             /(?P<model>[A-Za-z0-9-+._]+)
             /(?P<climate_forcing>[a-z0-9-]+)
             /(?P<period>[a-z0-9-_]+)"""
@@ -45,7 +43,11 @@ def main():
         }
 
         # write pattern as json
-        write_json(output_path, pattern_dict)
+        write_json(Path('output', pattern_path).with_suffix('.json'), pattern_dict)
+
+        # write model specific patterns
+        for model_path in get_sector_model_paths(definitions, pattern_path):
+            write_json(Path('output', model_path).with_suffix('.json'), pattern_dict)
 
 
 if __name__ == '__main__':
