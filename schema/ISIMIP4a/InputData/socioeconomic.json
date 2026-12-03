@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://protocol.isimip.org/schema/schema/ISIMIP4a/InputData/socioeconomic.yaml",
-  "commit": "e1843dc1f40f445dd4733d06b6f82a24af6b99bf",
+  "commit": "1c2061f28757f411f8bba61a5ec27a8152a5cf6e",
   "type": "object",
   "required": [
     "specifiers"
@@ -14,44 +14,44 @@
         "soc_dataset": {
           "type": "string",
           "enum": [
-            "gdp-per-capita-mer-countrylevel",
-            "landuse-pastures",
-            "gdp-ppp",
             "landuse-15crops",
-            "n-fertilizer-15crops",
-            "landuse-totals",
+            "ndep-drynhx",
+            "population-countrylevel",
+            "ggcmi-crop-calendar",
             "n-fertilizer-5crops",
-            "landuse-urbanareas",
-            "gdp-per-capita-ppp-countrylevel",
-            "population",
-            "population-stratification",
-            "ndep-noy",
-            "land-transformation",
-            "ndep-nhx",
-            "reservoirs-dams",
-            "ggcmi-crop-calendar-2021soc",
-            "fishing_effort",
-            "population-gridded",
-            "effort",
-            "effort-industrial-gridded",
-            "landuse-subgroups",
-            "gdp-mer-countrylevel",
-            "fixed-asset-value",
-            "ndep-drynoy",
-            "landuse-forests-and-natural-vegetation",
             "gridded_artisanal_fishing_effort",
             "ndep-wetnoy",
-            "effort-artisanal-gridded",
-            "population-countrylevel",
-            "gdp-per-capita-ppp",
-            "gridded_industrial_fishing_effort",
+            "land-transformation",
+            "effort",
+            "fixed-asset-value",
+            "landuse-subgroups",
+            "reservoirs-dams",
+            "fishing_effort",
+            "n-fertilizer-15crops",
+            "gdp-per-capita-mer-countrylevel",
+            "population-stratification",
+            "ndep-nhx",
+            "landuse-pastures",
             "ndep-wetnhx",
-            "ggcmi-crop-calendar",
-            "pctlake",
-            "wood_harvesting",
-            "ndep-drynhx",
+            "landuse-forests-and-natural-vegetation",
             "gdp-ppp-countrylevel",
-            "landuse-5crops"
+            "landuse-urbanareas",
+            "landuse-5crops",
+            "effort-artisanal-gridded",
+            "gridded_industrial_fishing_effort",
+            "effort-industrial-gridded",
+            "ndep-drynoy",
+            "population",
+            "wood_harvesting",
+            "population-gridded",
+            "gdp-per-capita-ppp-countrylevel",
+            "ggcmi-crop-calendar-2021soc",
+            "landuse-totals",
+            "pctlake",
+            "gdp-per-capita-ppp",
+            "gdp-ppp",
+            "gdp-mer-countrylevel",
+            "ndep-noy"
           ]
         },
         "soc_variable": {
@@ -60,40 +60,40 @@
         "soc_scenario": {
           "type": "string",
           "enum": [
-            "2021soc",
+            "1901soc",
             "1850soc-input-only",
             "1850soc",
-            "histsoc",
             "nat",
-            "1901soc"
+            "histsoc",
+            "2021soc"
           ]
         },
         "resolution": {
           "type": "string",
           "enum": [
-            "30arcmin",
-            "national",
-            "6arcmin",
-            "15arcmin",
-            "30arcsec",
             "5arcmin",
+            "30arcsec",
+            "6arcmin",
+            "60arcmin",
+            "national",
             "1arcmin",
-            "60arcmin"
+            "15arcmin",
+            "30arcmin"
           ]
         },
         "time_step": {
           "type": "string",
           "enum": [
-            "2hr",
-            "monthly",
-            "3hr",
-            "6hr",
-            "hourly",
-            "daily",
-            "annual",
+            "annual-gs",
             "monthly-gs",
+            "6hr",
+            "3hr",
+            "annual",
+            "monthly",
+            "daily",
             "fixed",
-            "annual-gs"
+            "hourly",
+            "2hr"
           ]
         },
         "start_year": {

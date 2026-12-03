@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://protocol.isimip.org/schema/schema/ISIMIP4a/InputData/climate/tropical_cyclones.yaml",
-  "commit": "e1843dc1f40f445dd4733d06b6f82a24af6b99bf",
+  "commit": "1c2061f28757f411f8bba61a5ec27a8152a5cf6e",
   "type": "object",
   "required": [
     "specifiers"
@@ -16,10 +16,10 @@
         "climate_scenario": {
           "type": "string",
           "enum": [
-            "ctrlclim",
-            "spinclim",
-            "obsclim",
             "counterclim",
+            "obsclim",
+            "spinclim",
+            "ctrlclim",
             "transclim"
           ]
         },
@@ -40,16 +40,16 @@
         "time_step": {
           "type": "string",
           "enum": [
-            "2hr",
-            "monthly",
-            "3hr",
-            "6hr",
-            "hourly",
-            "daily",
-            "annual",
+            "annual-gs",
             "monthly-gs",
+            "6hr",
+            "3hr",
+            "annual",
+            "monthly",
+            "daily",
             "fixed",
-            "annual-gs"
+            "hourly",
+            "2hr"
           ]
         },
         "start_year": {

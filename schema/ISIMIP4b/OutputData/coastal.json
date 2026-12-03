@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://protocol.isimip.org/schema/schema/ISIMIP4b/OutputData/coastal.yaml",
-  "commit": "e1843dc1f40f445dd4733d06b6f82a24af6b99bf",
+  "commit": "1c2061f28757f411f8bba61a5ec27a8152a5cf6e",
   "type": "object",
   "required": [
     "specifiers"
@@ -43,36 +43,36 @@
         "climate_scenario": {
           "type": "string",
           "enum": [
-            "scen7-h",
             "vl",
-            "historical",
-            "esm-scen7-vl",
             "esm-scen7-h",
+            "esm-scen7-vl",
+            "scen7-h",
+            "h",
+            "historical",
             "esm-picontrol",
             "scen7-vl",
-            "picontrol",
             "esm-hist",
-            "h"
+            "picontrol"
           ]
         },
         "soc_scenario": {
           "type": "string",
           "enum": [
-            "2021soc",
-            "2021soc-from-histsoc",
-            "1850soc",
-            "ssp3hsoc-noadapt",
+            "ssp3hsoc-adapt",
             "ssp1vlsoc-noadapt",
-            "ssp1vlsoc-adapt",
+            "1850soc",
             "histsoc",
-            "ssp3hsoc-adapt"
+            "ssp1vlsoc-adapt",
+            "ssp3hsoc-noadapt",
+            "2021soc",
+            "2021soc-from-histsoc"
           ]
         },
         "sens_scenario": {
           "type": "string",
           "enum": [
-            "default",
-            "2021co2"
+            "2021co2",
+            "default"
           ]
         },
         "variable": {
@@ -96,14 +96,14 @@
         "time_step": {
           "type": "string",
           "enum": [
-            "2hr",
-            "monthly",
-            "3hr",
             "6hr",
-            "hourly",
-            "daily",
+            "3hr",
             "annual",
-            "fixed"
+            "monthly",
+            "daily",
+            "fixed",
+            "hourly",
+            "2hr"
           ]
         },
         "start_year": {

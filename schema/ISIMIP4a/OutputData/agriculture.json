@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://protocol.isimip.org/schema/schema/ISIMIP4a/OutputData/agriculture.yaml",
-  "commit": "e1843dc1f40f445dd4733d06b6f82a24af6b99bf",
+  "commit": "1c2061f28757f411f8bba61a5ec27a8152a5cf6e",
   "type": "object",
   "required": [
     "specifiers"
@@ -35,8 +35,8 @@
         "detrending": {
           "type": "string",
           "enum": [
-            "detrended",
-            "observed"
+            "observed",
+            "detrended"
           ]
         },
         "climate_scenario": {
@@ -63,59 +63,59 @@
         "variable": {
           "type": "string",
           "enum": [
-            "nlosscum",
             "nincum",
-            "plantyear",
-            "evapcum",
-            "yield",
-            "soilmoist",
-            "biom",
-            "nleachcum",
-            "anthday",
-            "pirnreqcum",
-            "harvyear",
-            "nupcum",
+            "nlosscum",
             "matyday",
-            "plantday",
-            "initrcum"
+            "soilmoist",
+            "anthday",
+            "harvyear",
+            "evapcum",
+            "biom",
+            "pirnreqcum",
+            "plantyear",
+            "nleachcum",
+            "initrcum",
+            "yield",
+            "nupcum",
+            "plantday"
           ]
         },
         "crop": {
           "type": "string",
           "enum": [
-            "bea",
-            "ri1",
-            "sor",
-            "swh",
-            "pot",
+            "bar",
+            "cas",
             "cot",
-            "nut",
-            "pop",
             "sun",
+            "pop",
             "ric",
+            "pea",
+            "wwh",
+            "ri2",
             "sgc",
             "euc",
-            "bar",
+            "sor",
             "mgr",
-            "cas",
-            "mis",
-            "pea",
-            "rap",
-            "rye",
-            "mil",
             "mai",
-            "ri2",
-            "soy",
+            "whe",
+            "rap",
+            "swh",
+            "mis",
+            "rye",
             "sgb",
-            "wwh",
-            "whe"
+            "ri1",
+            "soy",
+            "nut",
+            "bea",
+            "pot",
+            "mil"
           ]
         },
         "irrigation": {
           "type": "string",
           "enum": [
-            "firr",
-            "noirr"
+            "noirr",
+            "firr"
           ]
         },
         "region": {
@@ -135,16 +135,16 @@
         "time_step": {
           "type": "string",
           "enum": [
-            "2hr",
-            "monthly",
-            "3hr",
-            "6hr",
-            "hourly",
-            "daily",
-            "annual",
+            "annual-gs",
             "monthly-gs",
+            "6hr",
+            "3hr",
+            "annual",
+            "monthly",
+            "daily",
             "fixed",
-            "annual-gs"
+            "hourly",
+            "2hr"
           ]
         },
         "start_year": {

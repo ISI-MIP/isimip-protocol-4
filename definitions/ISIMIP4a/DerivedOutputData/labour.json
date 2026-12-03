@@ -1,5 +1,5 @@
 {
-  "commit": "e1843dc1f40f445dd4733d06b6f82a24af6b99bf",
+  "commit": "1c2061f28757f411f8bba61a5ec27a8152a5cf6e",
   "variable": [
     {
       "specifier": "yieldchange",
@@ -218,6 +218,81 @@
         }
       ],
       "comment": "The files contain an additional variable `world` which is a land-sea-mask constructed from the countrymasks.",
+      "sectors": [
+        "agriculture",
+        "biodiversity",
+        "biomes",
+        "diarrhea",
+        "energy_demand",
+        "fire",
+        "forestry",
+        "health",
+        "fs-n",
+        "labour",
+        "lakes_global",
+        "lakes_local",
+        "peat",
+        "permafrost",
+        "water_global",
+        "water_regional"
+      ],
+      "format": "NetCDF"
+    },
+    {
+      "specifier": "territorymasks-binary",
+      "group": "countrymasks",
+      "resolution": [
+        "30 arcmin (0.5° grid)",
+        "30 arcsec"
+      ],
+      "path": "ISIMIP4a/InputData/geo_conditions/countrymasks/territorymasks-binary_<resolution>.nc",
+      "variables": [
+        {
+          "specifier": "<country-code>",
+          "long_name": "<country-name>",
+          "units": ""
+        }
+      ],
+      "comment": "**Important:** The masks cover the full national territory of each country, including its maritime areas (territorial waters), not just the land area.",
+      "sectors": [
+        "agriculture",
+        "biodiversity",
+        "biomes",
+        "diarrhea",
+        "energy_demand",
+        "fire",
+        "forestry",
+        "health",
+        "fs-n",
+        "labour",
+        "lakes_global",
+        "lakes_local",
+        "peat",
+        "permafrost",
+        "water_global",
+        "water_regional"
+      ],
+      "format": "NetCDF"
+    },
+    {
+      "specifier": "territorymasks-fractional",
+      "group": "countrymasks",
+      "resolution": [
+        "30 arcmin (0.5° grid)",
+        "15 arcmin",
+        "6 arcmin",
+        "5 arcmin",
+        "1 arcmin"
+      ],
+      "path": "ISIMIP4a/InputData/geo_conditions/countrymasks/territorymasks-fractional_<resolution>.nc",
+      "variables": [
+        {
+          "specifier": "<country-code>",
+          "long_name": "<country-name>",
+          "units": ""
+        }
+      ],
+      "comment": "**Important:** The masks cover the full national territory of each country, including its maritime areas (territorial waters), not just the land area.",
       "sectors": [
         "agriculture",
         "biodiversity",

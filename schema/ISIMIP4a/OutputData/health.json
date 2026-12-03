@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://protocol.isimip.org/schema/schema/ISIMIP4a/OutputData/health.yaml",
-  "commit": "e1843dc1f40f445dd4733d06b6f82a24af6b99bf",
+  "commit": "1c2061f28757f411f8bba61a5ec27a8152a5cf6e",
   "type": "object",
   "required": [
     "specifiers"
@@ -33,8 +33,8 @@
         "detrending": {
           "type": "string",
           "enum": [
-            "detrended",
-            "observed"
+            "observed",
+            "detrended"
           ]
         },
         "climate_scenario": {
@@ -62,17 +62,17 @@
           "type": "string",
           "enum": [
             "pop",
-            "ancold",
             "anheat",
-            "btm"
+            "btm",
+            "ancold"
           ]
         },
         "r": {
           "type": "string",
           "enum": [
-            "lower",
             "central",
-            "upper"
+            "upper",
+            "lower"
           ]
         },
         "region": {
@@ -92,14 +92,14 @@
         "time_step": {
           "type": "string",
           "enum": [
-            "2hr",
-            "monthly",
-            "3hr",
             "6hr",
-            "hourly",
-            "daily",
+            "3hr",
             "annual",
-            "fixed"
+            "monthly",
+            "daily",
+            "fixed",
+            "hourly",
+            "2hr"
           ]
         },
         "start_year": {
