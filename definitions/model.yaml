@@ -73,6 +73,16 @@
   - ISIMIP4a
   - ISIMIP4b
 
+- specifier: glm4-ceab
+  title: GLM4-CEAB
+  primary_sector: lakes_global
+  sectors:
+    - lakes_global
+    - lakes_local
+  simulation_rounds:
+  - ISIMIP4a
+  - ISIMIP4b
+
 - specifier: globgm
   title: GLOBGM
   primary_sector: groundwater
