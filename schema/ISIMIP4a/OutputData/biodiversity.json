@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://protocol.isimip.org/schema/schema/ISIMIP4a/OutputData/biodiversity.yaml",
-  "commit": "1c2061f28757f411f8bba61a5ec27a8152a5cf6e",
+  "commit": "8de9dbd0214f64ca9dfb905a74f4b96adc5d5ba8",
   "type": "object",
   "required": [
     "specifiers"
@@ -40,17 +40,17 @@
         "climate_scenario": {
           "type": "string",
           "enum": [
-            "obsclim",
-            "counterclim"
+            "counterclim",
+            "obsclim"
           ]
         },
         "soc_scenario": {
           "type": "string",
           "enum": [
-            "histsoc",
-            "nat",
+            "2021soc",
             "1901soc",
-            "2021soc"
+            "histsoc",
+            "nat"
           ]
         },
         "sens_scenario": {
@@ -62,37 +62,37 @@
         "variable": {
           "type": "string",
           "enum": [
-            "landfrac",
-            "amphibianbuff",
-            "reptilebuff",
-            "amphibianprob",
-            "birdprob",
             "birdocc",
-            "reptileprob",
-            "reptileocc",
-            "amphibianocc",
-            "mammalocc",
             "mammalpbuffer",
-            "amphibianpbuffer",
-            "cellarea",
-            "birdoccbuff",
-            "birdpbuffer",
+            "contfrac",
             "amphibianoccbuff",
-            "mammaloccbuff",
-            "reptilepbuffer",
+            "reptileprob",
+            "amphibianprob",
+            "birdoccbuff",
+            "landfrac",
+            "reptilebuff",
             "reptileoccbuff",
-            "mammalprob",
-            "birdbuff",
+            "amphibianpbuffer",
+            "birdpbuffer",
+            "mammaloccbuff",
+            "reptileocc",
+            "amphibianbuff",
             "mammalbuff",
-            "contfrac"
+            "reptilepbuffer",
+            "mammalprob",
+            "mammalocc",
+            "birdbuff",
+            "birdprob",
+            "amphibianocc",
+            "cellarea"
           ]
         },
         "region": {
           "type": "string",
           "enum": [
-            "along-track",
+            "europe",
             "global",
-            "europe"
+            "along-track"
           ]
         },
         "resolution": {
@@ -104,15 +104,15 @@
         "time_step": {
           "type": "string",
           "enum": [
-            "6hr",
-            "3hr",
+            "daily",
             "annual",
             "monthly",
-            "daily",
-            "fixed",
+            "3hr",
             "30year-mean",
+            "fixed",
+            "2hr",
             "hourly",
-            "2hr"
+            "6hr"
           ]
         },
         "start_year": {

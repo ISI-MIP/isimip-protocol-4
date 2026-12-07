@@ -1,5 +1,5 @@
 {
-  "commit": "1c2061f28757f411f8bba61a5ec27a8152a5cf6e",
+  "commit": "8de9dbd0214f64ca9dfb905a74f4b96adc5d5ba8",
   "variable": [
     {
       "specifier": "soil",
@@ -1158,7 +1158,7 @@
       "specifier": "ec-earth3-esm-1-1",
       "title": "EC-Earth3-ESM-1-1",
       "priority": 1,
-      "url": "https://www.isimip.org/gettingstarted/input-data-bias-adjustment",
+      "url": "https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/",
       "simulation_rounds": [
         "ISIMIP4b"
       ],
@@ -1177,7 +1177,7 @@
       "specifier": "ukesm1-3-ll",
       "title": "UKESM1-3-LL",
       "priority": 1,
-      "url": "https://www.isimip.org/gettingstarted/input-data-bias-adjustment",
+      "url": "https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/",
       "simulation_rounds": [
         "ISIMIP4b"
       ],
@@ -1212,7 +1212,7 @@
           "units": "1"
         }
       ],
-      "comment": "Input dataset documentation → [Land-sea mask](https://www.isimip.org/gettingstarted/input-data-bias-adjustment).",
+      "comment": "Input dataset documentation → [Land-sea mask](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/41).",
       "sectors": [
         "agriculture",
         "biodiversity",
@@ -1245,7 +1245,7 @@
           "units": "1"
         }
       ],
-      "comment": "Input dataset documentation → [Land-sea mask](https://www.isimip.org/gettingstarted/input-data-bias-adjustment). Same as **landseamask** but without Antarctica.",
+      "comment": "Input dataset documentation → [Land-sea mask](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/41). Same as **landseamask** but without Antarctica.",
       "sectors": [
         "agriculture",
         "biodiversity",
@@ -1278,7 +1278,7 @@
           "units": "1"
         }
       ],
-      "comment": "Input dataset documentation → [Land-sea mask](https://www.isimip.org/gettingstarted/input-data-bias-adjustment). This is the generic land-sea mask from ISIMIP2b that is to be used for global water simulations in ISIMIP4. It marks more grid cells as land than **landseamask**. Over those additional land cells, the climate data that are based on W5E5 (GSWP3-W5E5 as well as climate data bias-adjusted using W5E5) are not guaranteed to represent climate conditions over land. Instead they may represent climate conditions over sea or a mix of conditions over land and sea.",
+      "comment": "Input dataset documentation → [Land-sea mask](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/41). This is the generic land-sea mask from ISIMIP2b that is to be used for global water simulations in ISIMIP4. It marks more grid cells as land than **landseamask**. Over those additional land cells, the climate data that are based on W5E5 (GSWP3-W5E5 as well as climate data bias-adjusted using W5E5) are not guaranteed to represent climate conditions over land. Instead they may represent climate conditions over sea or a mix of conditions over land and sea.",
       "sectors": [
         "agriculture",
         "biodiversity",
@@ -1462,7 +1462,7 @@
           "units": ""
         }
       ],
-      "comment": "Input dataset documentation → [Soil data (gswp3_hwsd)](https://www.isimip.org/gettingstarted/input-data-bias-adjustment).",
+      "comment": "Input dataset documentation → [Soil data (gswp3_hwsd)](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/138/).",
       "sectors": [
         "agriculture",
         "biodiversity",
@@ -1575,7 +1575,7 @@
           "units": ""
         }
       ],
-      "comment": "Input dataset documentation → [Soil data (hwsd_soil_data_all_land, hwsd_soil_data_on_cropland)](https://www.isimip.org/gettingstarted/input-data-bias-adjustment). Provided by the AgMIP project.",
+      "comment": "Input dataset documentation → [Soil data (hwsd_soil_data_all_land, hwsd_soil_data_on_cropland)](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/138/). Provided by the AgMIP project.",
       "sectors": [
         "agriculture",
         "biodiversity",
@@ -1688,7 +1688,7 @@
           "units": ""
         }
       ],
-      "comment": "Input dataset documentation → [Soil data (hwsd_soil_data_all_land, hwsd_soil_data_on_cropland)](https://www.isimip.org/gettingstarted/input-data-bias-adjustment). Provided by the AgMIP project.",
+      "comment": "Input dataset documentation → [Soil data (hwsd_soil_data_all_land, hwsd_soil_data_on_cropland)](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/138/). Provided by the AgMIP project.",
       "sectors": [
         "agriculture",
         "biodiversity",
@@ -2004,7 +2004,7 @@
       "group": "static-forcing",
       "title": "Soil data",
       "status": "optional",
-      "doi": null,
+      "doi": "https://doi.org/10.48364/ISIMIP.942125",
       "path": "ISIMIP4b/InputData/geo_conditions/soil/",
       "sectors": [
         "agriculture",
@@ -2029,7 +2029,7 @@
       "group": "static-forcing",
       "title": "Land-sea mask",
       "status": "optional",
-      "doi": null,
+      "doi": "https://doi.org/10.48364/ISIMIP.822294",
       "path": "ISIMIP4b/InputData/geo_conditions/landseamask/",
       "sectors": [
         "agriculture",
@@ -2061,7 +2061,7 @@
       "group": "static-forcing",
       "title": "Country masks",
       "status": "optional",
-      "doi": null,
+      "doi": "https://doi.org/10.48364/ISIMIP.124766",
       "path": "ISIMIP4b/InputData/geo_conditions/countrymasks/",
       "sectors": [
         "agriculture",
@@ -2087,10 +2087,10 @@
       "group": "soc-forcing",
       "title": "Population data",
       "status": "mandatory",
-      "doi": {
-        "ISIMIP4a": null,
-        "ISIMIP4b": null
-      },
+      "doi": [
+        "https://doi.org/10.48364/ISIMIP.683762.1",
+        "https://doi.org/10.48364/ISIMIP.289198"
+      ],
       "path": [
         "ISIMIP4b/InputData/socioeconomic/population/histsoc/",
         "ISIMIP4b/InputData/socioeconomic/population/1850soc/",
@@ -2105,10 +2105,10 @@
       "group": "soc-forcing",
       "title": "GDP data",
       "status": "mandatory",
-      "doi": {
-        "ISIMIP4a": null,
-        "ISIMIP4b": null
-      },
+      "doi": [
+        "https://doi.org/10.48364/ISIMIP.121809",
+        "https://doi.org/10.48364/ISIMIP.788503"
+      ],
       "path": [
         "ISIMIP4b/InputData/socioeconomic/gdp/histsoc/",
         "ISIMIP4b/InputData/socioeconomic/gdp/1850soc/",
@@ -2123,10 +2123,10 @@
       "group": "soc-forcing",
       "title": "Fixed assets",
       "status": "mandatory",
-      "doi": {
-        "ISIMIP4a": null,
-        "ISIMIP4b": null
-      },
+      "doi": [
+        "https://doi.org/10.48364/ISIMIP.613225",
+        "https://doi.org/10.48364/ISIMIP.341648"
+      ],
       "path": [
         "ISIMIP4b/InputData/socioeconomic/fixed-assets/histsoc/",
         "ISIMIP4b/InputData/socioeconomic/fixed-assets/1850soc/",
@@ -2141,10 +2141,10 @@
       "group": "soc-forcing",
       "title": "Land use and irrigation data",
       "status": "mandatory",
-      "doi": {
-        "ISIMIP4a": null,
-        "ISIMIP4b": null
-      },
+      "doi": [
+        "https://doi.org/10.48364/ISIMIP.764251",
+        "https://doi.org/10.48364/ISIMIP.516981"
+      ],
       "path": [
         "ISIMIP4b/InputData/socioeconomic/landuse/histsoc/",
         "ISIMIP4b/InputData/socioeconomic/landuse/1850soc/",
@@ -2178,10 +2178,10 @@
       "group": "soc-forcing",
       "title": "Wood harvest",
       "status": "optional",
-      "doi": {
-        "ISIMIP4a": null,
-        "ISIMIP4b": null
-      },
+      "doi": [
+        "https://doi.org/10.48364/ISIMIP.780991",
+        "https://doi.org/10.48364/ISIMIP.856106"
+      ],
       "path": [
         "ISIMIP4b/InputData/socioeconomic/wood_harvesting/histsoc/",
         "ISIMIP4b/InputData/socioeconomic/wood_harvesting/1850soc/",
@@ -2206,10 +2206,10 @@
       "group": "soc-forcing",
       "title": "Land transformation",
       "status": "optional",
-      "doi": {
-        "ISIMIP4a": null,
-        "ISIMIP4b": null
-      },
+      "doi": [
+        "https://doi.org/10.48364/ISIMIP.958314",
+        "https://doi.org/10.48364/ISIMIP.891462"
+      ],
       "path": [
         "ISIMIP4b/InputData/socioeconomic/land-transformation/histsoc/",
         "ISIMIP4b/InputData/socioeconomic/land-transformation/1850soc/",
@@ -2241,10 +2241,10 @@
       "group": "soc-forcing",
       "title": "N-deposition",
       "status": "optional",
-      "doi": {
-        "ISIMIP4a": null,
-        "ISIMIP4b": null
-      },
+      "doi": [
+        "https://doi.org/10.48364/ISIMIP.255293",
+        "https://doi.org/10.48364/ISIMIP.603098"
+      ],
       "path": [
         "ISIMIP4b/InputData/socioeconomic/n-deposition/histsoc/",
         "ISIMIP4b/InputData/socioeconomic/n-deposition/1850soc/",
@@ -2277,7 +2277,7 @@
       "group": "gcm-forcing",
       "title": "GCM-based atmospheric forcing",
       "status": "mandatory",
-      "doi": null,
+      "doi": "https://doi.org/10.48364/ISIMIP.441185",
       "path": [
         "ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/picontrol/",
         "ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/esm-picontrol/",
@@ -2288,7 +2288,7 @@
         "ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/scen7-h/",
         "ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/esm-scen7-h/"
       ],
-      "comment": "Input dataset documentation → [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment)",
+      "comment": "Input dataset documentation →\n[EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)\n[UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)\n",
       "simulation_rounds": [
         "ISIMIP4b"
       ],
@@ -2344,7 +2344,7 @@
       "group": "gcm-forcing",
       "title": "Atmospheric CO₂ concentration",
       "status": "mandatory",
-      "doi": null,
+      "doi": "https://doi.org/10.48364/ISIMIP.219833",
       "path": [
         "ISIMIP4b/InputData/climate/atmosphere_composition/co2/picontrol/",
         "ISIMIP4b/InputData/climate/atmosphere_composition/co2/historical/",
@@ -2379,7 +2379,7 @@
       "group": "gcm-forcing",
       "title": "Atmospheric CH₄ concentration",
       "status": "mandatory",
-      "doi": null,
+      "doi": "https://doi.org/10.48364/ISIMIP.219833",
       "path": [
         "ISIMIP4b/InputData/climate/atmosphere_composition/ch4/picontrol/",
         "ISIMIP4b/InputData/climate/atmosphere_composition/ch4/historical/",
@@ -5445,7 +5445,7 @@
       "frequency": "daily",
       "resolution": "0.5° grid",
       "path": "ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/<climate-scenario>/<climate-forcing>/<climate-forcing>_r1i1p1f1_w5e5_<climate-scenario>_hurs_global_30arcmin_daily_<start_year>_<end_year>.nc",
-      "comment": "Input dataset documentation → [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment)",
+      "comment": "Input dataset documentation →\n[EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)\n[UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)\n",
       "sectors": [
         "agriculture",
         "biodiversity",
@@ -5468,7 +5468,8 @@
         "water_quality"
       ],
       "climate_forcing": [
-        "EC-Earth3-ESM-1-1"
+        "EC-Earth3-ESM-1-1",
+        "UKESM1-3-LL"
       ]
     },
     {
@@ -5480,7 +5481,7 @@
       "frequency": "daily",
       "resolution": "0.5° grid",
       "path": "ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/<climate-scenario>/<climate-forcing>/<climate-forcing>_r1i1p1f1_w5e5_<climate-scenario>_huss_global_30arcmin_daily_<start_year>_<end_year>.nc",
-      "comment": "Input dataset documentation → [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment)",
+      "comment": "Input dataset documentation →\n[EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)\n[UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)\n",
       "sectors": [
         "agriculture",
         "biodiversity",
@@ -5503,7 +5504,8 @@
         "water_quality"
       ],
       "climate_forcing": [
-        "EC-Earth3-ESM-1-1"
+        "EC-Earth3-ESM-1-1",
+        "UKESM1-3-LL"
       ]
     },
     {
@@ -5517,7 +5519,7 @@
         "0.5° grid"
       ],
       "path": "ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/<climate-scenario>/<climate-forcing>/<climate-forcing>_r1i1p1f1_w5e5_<climate-scenario>_pr_global_30arcmin_daily_<start_year>_<end_year>.nc",
-      "comment": "Input dataset documentation → [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment)",
+      "comment": "Input dataset documentation →\n[EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)\n[UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)\n",
       "sectors": [
         "agriculture",
         "biodiversity",
@@ -5540,7 +5542,8 @@
         "water_quality"
       ],
       "climate_forcing": [
-        "EC-Earth3-ESM-1-1"
+        "EC-Earth3-ESM-1-1",
+        "UKESM1-3-LL"
       ]
     },
     {
@@ -5552,7 +5555,7 @@
       "frequency": "daily",
       "resolution": "0.5° grid",
       "path": "ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/<climate-scenario>/<climate-forcing>/<climate-forcing>_r1i1p1f1_w5e5_<climate-scenario>_prsn_global_30arcmin_daily_<start_year>_<end_year>.nc",
-      "comment": "Input dataset documentation → [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment)",
+      "comment": "Input dataset documentation →\n[EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)\n[UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)\n",
       "sectors": [
         "agriculture",
         "biodiversity",
@@ -5575,7 +5578,8 @@
         "water_quality"
       ],
       "climate_forcing": [
-        "EC-Earth3-ESM-1-1"
+        "EC-Earth3-ESM-1-1",
+        "UKESM1-3-LL"
       ]
     },
     {
@@ -5587,7 +5591,7 @@
       "frequency": "daily",
       "resolution": "0.5° grid",
       "path": "ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/<climate-scenario>/<climate-forcing>/<climate-forcing>_r1i1p1f1_w5e5_<climate-scenario>_ps_global_30arcmin_daily_<start_year>_<end_year>.nc",
-      "comment": "Input dataset documentation → [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment)",
+      "comment": "Input dataset documentation →\n[EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)\n[UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)\n",
       "sectors": [
         "agriculture",
         "biodiversity",
@@ -5610,7 +5614,8 @@
         "water_quality"
       ],
       "climate_forcing": [
-        "EC-Earth3-ESM-1-1"
+        "EC-Earth3-ESM-1-1",
+        "UKESM1-3-LL"
       ]
     },
     {
@@ -5622,7 +5627,7 @@
       "frequency": "daily",
       "resolution": "0.5° grid",
       "path": "ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/<climate-scenario>/<climate-forcing>/<climate-forcing>_r1i1p1f1_w5e5_<climate-scenario>_rlds_global_30arcmin_daily_<start_year>_<end_year>.nc",
-      "comment": "Input dataset documentation → [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment)",
+      "comment": "Input dataset documentation →\n[EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)\n[UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)\n",
       "sectors": [
         "agriculture",
         "biodiversity",
@@ -5645,7 +5650,8 @@
         "water_quality"
       ],
       "climate_forcing": [
-        "EC-Earth3-ESM-1-1"
+        "EC-Earth3-ESM-1-1",
+        "UKESM1-3-LL"
       ]
     },
     {
@@ -5659,7 +5665,7 @@
         "0.5° grid"
       ],
       "path": "ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/<climate-scenario>/<climate-forcing>/<climate-forcing>_r1i1p1f1_w5e5_<climate-scenario>_rsds_global_30arcmin_daily_<start_year>_<end_year>.nc",
-      "comment": "Input dataset documentation → [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment)",
+      "comment": "Input dataset documentation →\n[EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)\n[UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)\n",
       "sectors": [
         "agriculture",
         "biodiversity",
@@ -5682,7 +5688,8 @@
         "water_quality"
       ],
       "climate_forcing": [
-        "EC-Earth3-ESM-1-1"
+        "EC-Earth3-ESM-1-1",
+        "UKESM1-3-LL"
       ]
     },
     {
@@ -5694,7 +5701,7 @@
       "frequency": "daily",
       "resolution": "0.5° grid",
       "path": "ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/<climate-scenario>/<climate-forcing>/<climate-forcing>_r1i1p1f1_w5e5_<climate-scenario>_sfcwind_global_30arcmin_daily_<start_year>_<end_year>.nc",
-      "comment": "Input dataset documentation → [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment)",
+      "comment": "Input dataset documentation →\n[EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)\n[UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)\n",
       "sectors": [
         "agriculture",
         "biodiversity",
@@ -5717,7 +5724,8 @@
         "water_quality"
       ],
       "climate_forcing": [
-        "EC-Earth3-ESM-1-1"
+        "EC-Earth3-ESM-1-1",
+        "UKESM1-3-LL"
       ]
     },
     {
@@ -5731,7 +5739,7 @@
         "0.5° grid"
       ],
       "path": "ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/<climate-scenario>/<climate-forcing>/<climate-forcing>_r1i1p1f1_w5e5_<climate-scenario>_tas_global_30arcmin_daily_<start_year>_<end_year>.nc",
-      "comment": "Input dataset documentation → [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment)",
+      "comment": "Input dataset documentation →\n[EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)\n[UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)\n",
       "sectors": [
         "agriculture",
         "biodiversity",
@@ -5754,7 +5762,8 @@
         "water_quality"
       ],
       "climate_forcing": [
-        "EC-Earth3-ESM-1-1"
+        "EC-Earth3-ESM-1-1",
+        "UKESM1-3-LL"
       ]
     },
     {
@@ -5768,7 +5777,7 @@
         "0.5° grid"
       ],
       "path": "ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/<climate-scenario>/<climate-forcing>/<climate-forcing>_r1i1p1f1_w5e5_<climate-scenario>_tasmax_global_30arcmin_daily_<start_year>_<end_year>.nc",
-      "comment": "Input dataset documentation → [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment)",
+      "comment": "Input dataset documentation →\n[EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)\n[UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)\n",
       "sectors": [
         "agriculture",
         "biodiversity",
@@ -5791,7 +5800,8 @@
         "water_quality"
       ],
       "climate_forcing": [
-        "EC-Earth3-ESM-1-1"
+        "EC-Earth3-ESM-1-1",
+        "UKESM1-3-LL"
       ]
     },
     {
@@ -5805,7 +5815,7 @@
         "0.5° grid"
       ],
       "path": "ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/<climate-scenario>/<climate-forcing>/<climate-forcing>_r1i1p1f1_w5e5_<climate-scenario>_tasmin_global_30arcmin_daily_<start_year>_<end_year>.nc",
-      "comment": "Input dataset documentation → [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment)",
+      "comment": "Input dataset documentation →\n[EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)\n[UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)\n",
       "sectors": [
         "agriculture",
         "biodiversity",
@@ -5828,7 +5838,8 @@
         "water_quality"
       ],
       "climate_forcing": [
-        "EC-Earth3-ESM-1-1"
+        "EC-Earth3-ESM-1-1",
+        "UKESM1-3-LL"
       ]
     }
   ],

@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://protocol.isimip.org/schema/schema/ISIMIP4a/OutputData/groundwater.yaml",
-  "commit": "1c2061f28757f411f8bba61a5ec27a8152a5cf6e",
+  "commit": "8de9dbd0214f64ca9dfb905a74f4b96adc5d5ba8",
   "type": "object",
   "required": [
     "specifiers"
@@ -40,16 +40,16 @@
         "climate_scenario": {
           "type": "string",
           "enum": [
-            "obsclim",
-            "counterclim"
+            "counterclim",
+            "obsclim"
           ]
         },
         "soc_scenario": {
           "type": "string",
           "enum": [
-            "histsoc",
+            "2021soc",
             "1901soc",
-            "2021soc"
+            "histsoc"
           ]
         },
         "sens_scenario": {
@@ -63,37 +63,37 @@
         "variable": {
           "type": "string",
           "enum": [
-            "lfn",
             "head",
-            "gwdrnlak",
-            "qrd",
-            "capillary",
-            "ret",
-            "groundwstor",
-            "abs",
-            "depl",
-            "absind",
-            "gwdrnwet",
-            "lflf",
             "wtd",
-            "lfff",
+            "abs",
+            "lflf",
+            "qrd",
+            "absdom",
+            "absind",
+            "gwdrn",
             "sgd",
             "absirr",
+            "ret",
+            "absliv",
+            "gwdrnlak",
+            "lfn",
+            "groundwstor",
             "gwdrnriv",
             "lfrf",
+            "lfff",
+            "gwdrnwet",
+            "gwdrnspr",
             "absd",
-            "gwdrn",
-            "absdom",
-            "absliv",
-            "gwdrnspr"
+            "capillary",
+            "depl"
           ]
         },
         "region": {
           "type": "string",
           "enum": [
-            "along-track",
+            "europe",
             "global",
-            "europe"
+            "along-track"
           ]
         },
         "resolution": {
@@ -105,14 +105,14 @@
         "time_step": {
           "type": "string",
           "enum": [
-            "6hr",
-            "3hr",
+            "daily",
             "annual",
             "monthly",
-            "daily",
+            "3hr",
             "fixed",
+            "2hr",
             "hourly",
-            "2hr"
+            "6hr"
           ]
         },
         "start_year": {

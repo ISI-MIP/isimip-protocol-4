@@ -1,5 +1,5 @@
 {
-  "commit": "1c2061f28757f411f8bba61a5ec27a8152a5cf6e",
+  "commit": "8de9dbd0214f64ca9dfb905a74f4b96adc5d5ba8",
   "variable": [
     {
       "specifier": "tcb",
@@ -849,8 +849,7 @@
       "specifier": "static-ocean",
       "group": "static-forcing",
       "title": "Static ocean properties",
-      "status": "optional",
-      "path": "ISIMIP4a/InputData/geo_conditions/ocean/",
+      "status": "under construction",
       "sectors": [
         "marine-fishery_global",
         "marine-fishery_regional"
@@ -907,10 +906,9 @@
       "group": "soc-forcing",
       "title": "Population data",
       "status": "mandatory",
-      "doi": {
-        "ISIMIP4a": null,
-        "ISIMIP4b": null
-      },
+      "doi": [
+        "https://doi.org/10.48364/ISIMIP.683762.1"
+      ],
       "path": [
         "ISIMIP4a/InputData/socioeconomic/population/histsoc/",
         "ISIMIP4a/InputData/socioeconomic/population/1901soc/",
@@ -923,10 +921,9 @@
       "group": "soc-forcing",
       "title": "GDP data",
       "status": "mandatory",
-      "doi": {
-        "ISIMIP4a": null,
-        "ISIMIP4b": null
-      },
+      "doi": [
+        "https://doi.org/10.48364/ISIMIP.121809"
+      ],
       "path": [
         "ISIMIP4a/InputData/socioeconomic/gdp/histsoc/",
         "ISIMIP4a/InputData/socioeconomic/gdp/1901soc/",
@@ -939,10 +936,9 @@
       "group": "soc-forcing",
       "title": "Fixed assets",
       "status": "mandatory",
-      "doi": {
-        "ISIMIP4a": null,
-        "ISIMIP4b": null
-      },
+      "doi": [
+        "https://doi.org/10.48364/ISIMIP.613225"
+      ],
       "path": [
         "ISIMIP4a/InputData/socioeconomic/fixed-assets/histsoc/",
         "ISIMIP4a/InputData/socioeconomic/fixed-assets/1901soc/",
@@ -956,10 +952,9 @@
       "title": "Marine fishing effort",
       "mandatory": true,
       "status": "under development",
-      "doi": {
-        "ISIMIP4a": null,
-        "ISIMIP4b": null
-      },
+      "doi": [
+        "https://doi.org/10.48364/ISIMIP.575719"
+      ],
       "path": "ISIMIP4a/InputData/socioeconomic/fishing/histsoc/",
       "sectors": [
         "marine-fishery_global",
@@ -3908,7 +3903,7 @@
         "marine-fishery_global",
         "marine-fishery_regional"
       ],
-      "comment": "Input dataset documentation → [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)",
+      "comment": "Input dataset documentation →\n[GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)\n",
       "climate_forcing": [
         "GFDL-MOM6-COBALT2"
       ]
@@ -3932,7 +3927,7 @@
         "marine-fishery_global",
         "marine-fishery_regional"
       ],
-      "comment": "Input dataset documentation → [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/136/)",
+      "comment": "Input dataset documentation →\n[GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)\n",
       "climate_forcing": [
         "GFDL-MOM6-COBALT2"
       ]
@@ -3953,7 +3948,7 @@
         "marine-fishery_global",
         "marine-fishery_regional"
       ],
-      "comment": "Input dataset documentation → [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/136/)",
+      "comment": "Input dataset documentation →\n[GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)\n",
       "climate_forcing": [
         "GFDL-MOM6-COBALT2"
       ]
@@ -3974,7 +3969,7 @@
         "marine-fishery_global",
         "marine-fishery_regional"
       ],
-      "comment": "Input dataset documentation → [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/136/)",
+      "comment": "Input dataset documentation →\n[GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)\n",
       "climate_forcing": [
         "GFDL-MOM6-COBALT2"
       ]
@@ -3995,7 +3990,7 @@
         "marine-fishery_global",
         "marine-fishery_regional"
       ],
-      "comment": "Input dataset documentation → [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/136/)",
+      "comment": "Input dataset documentation →\n[GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)\n",
       "climate_forcing": [
         "GFDL-MOM6-COBALT2"
       ]
@@ -4016,7 +4011,7 @@
         "marine-fishery_global",
         "marine-fishery_regional"
       ],
-      "comment": "Input dataset documentation → [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/136/)",
+      "comment": "Input dataset documentation →\n[GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)\n",
       "climate_forcing": [
         "GFDL-MOM6-COBALT2"
       ]
@@ -4041,7 +4036,7 @@
         "marine-fishery_global",
         "marine-fishery_regional"
       ],
-      "comment": "Input dataset documentation → [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/136/)",
+      "comment": "Input dataset documentation →\n[GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)\n",
       "climate_forcing": [
         "GFDL-MOM6-COBALT2"
       ]
@@ -4066,7 +4061,7 @@
         "marine-fishery_global",
         "marine-fishery_regional"
       ],
-      "comment": "Input dataset documentation → [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/136/)",
+      "comment": "Input dataset documentation →\n[GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)\n",
       "climate_forcing": [
         "GFDL-MOM6-COBALT2"
       ]
@@ -4095,7 +4090,7 @@
         "marine-fishery_global",
         "marine-fishery_regional"
       ],
-      "comment": "Input dataset documentation → [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/136/)",
+      "comment": "Input dataset documentation →\n[GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)\n",
       "climate_forcing": [
         "GFDL-MOM6-COBALT2"
       ]
@@ -4121,7 +4116,7 @@
         "marine-fishery_global",
         "marine-fishery_regional"
       ],
-      "comment": "Input dataset documentation → [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/136/)",
+      "comment": "Input dataset documentation →\n[GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)\n",
       "climate_forcing": [
         "GFDL-MOM6-COBALT2"
       ]
@@ -4147,7 +4142,7 @@
         "marine-fishery_global",
         "marine-fishery_regional"
       ],
-      "comment": "Input dataset documentation → [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/136/)",
+      "comment": "Input dataset documentation →\n[GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)\n",
       "climate_forcing": [
         "GFDL-MOM6-COBALT2"
       ]
@@ -4172,7 +4167,7 @@
         "marine-fishery_global",
         "marine-fishery_regional"
       ],
-      "comment": "Input dataset documentation → [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/136/)",
+      "comment": "Input dataset documentation →\n[GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)\n",
       "climate_forcing": [
         "GFDL-MOM6-COBALT2"
       ]
@@ -4197,7 +4192,7 @@
         "marine-fishery_global",
         "marine-fishery_regional"
       ],
-      "comment": "Input dataset documentation → [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/136/)",
+      "comment": "Input dataset documentation →\n[GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)\n",
       "climate_forcing": [
         "GFDL-MOM6-COBALT2"
       ]
@@ -4222,7 +4217,7 @@
         "marine-fishery_global",
         "marine-fishery_regional"
       ],
-      "comment": "Input dataset documentation → [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/136/)",
+      "comment": "Input dataset documentation →\n[GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)\n",
       "climate_forcing": [
         "GFDL-MOM6-COBALT2"
       ]
@@ -4247,7 +4242,7 @@
         "marine-fishery_global",
         "marine-fishery_regional"
       ],
-      "comment": "Input dataset documentation → [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/136/)",
+      "comment": "Input dataset documentation →\n[GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)\n",
       "climate_forcing": [
         "GFDL-MOM6-COBALT2"
       ]
@@ -4272,7 +4267,7 @@
         "marine-fishery_global",
         "marine-fishery_regional"
       ],
-      "comment": "Input dataset documentation → [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/136/)",
+      "comment": "Input dataset documentation →\n[GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)\n",
       "climate_forcing": [
         "GFDL-MOM6-COBALT2"
       ]
@@ -4297,7 +4292,7 @@
         "marine-fishery_global",
         "marine-fishery_regional"
       ],
-      "comment": "Input dataset documentation → [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/136/)",
+      "comment": "Input dataset documentation →\n[GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)\n",
       "climate_forcing": [
         "GFDL-MOM6-COBALT2"
       ]
@@ -4323,7 +4318,7 @@
         "marine-fishery_global",
         "marine-fishery_regional"
       ],
-      "comment": "Input dataset documentation → [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/136/)",
+      "comment": "Input dataset documentation →\n[GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)\n",
       "climate_forcing": [
         "GFDL-MOM6-COBALT2"
       ]
@@ -4344,7 +4339,7 @@
         "marine-fishery_global",
         "marine-fishery_regional"
       ],
-      "comment": "Input dataset documentation → [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/136/)",
+      "comment": "Input dataset documentation →\n[GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)\n",
       "climate_forcing": [
         "GFDL-MOM6-COBALT2"
       ]
@@ -4365,7 +4360,7 @@
         "marine-fishery_global",
         "marine-fishery_regional"
       ],
-      "comment": "Input dataset documentation → [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/136/)",
+      "comment": "Input dataset documentation →\n[GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)\n",
       "climate_forcing": [
         "GFDL-MOM6-COBALT2"
       ]
@@ -4386,7 +4381,7 @@
         "marine-fishery_global",
         "marine-fishery_regional"
       ],
-      "comment": "Input dataset documentation → [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/136/)",
+      "comment": "Input dataset documentation →\n[GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)\n",
       "climate_forcing": [
         "GFDL-MOM6-COBALT2"
       ]
@@ -4408,7 +4403,7 @@
         "marine-fishery_regional",
         "health"
       ],
-      "comment": "Input dataset documentation → [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/136/)",
+      "comment": "Input dataset documentation →\n[GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)\n",
       "climate_forcing": [
         "GFDL-MOM6-COBALT2"
       ]
@@ -4429,7 +4424,7 @@
         "marine-fishery_global",
         "marine-fishery_regional"
       ],
-      "comment": "Input dataset documentation → [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/136/)",
+      "comment": "Input dataset documentation →\n[GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)\n",
       "climate_forcing": [
         "GFDL-MOM6-COBALT2"
       ]
@@ -4450,7 +4445,7 @@
         "marine-fishery_global",
         "marine-fishery_regional"
       ],
-      "comment": "Input dataset documentation → [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/136/)",
+      "comment": "Input dataset documentation →\n[GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)\n",
       "climate_forcing": [
         "GFDL-MOM6-COBALT2"
       ]
@@ -4475,7 +4470,7 @@
         "marine-fishery_global",
         "marine-fishery_regional"
       ],
-      "comment": "Input dataset documentation → [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/136/)",
+      "comment": "Input dataset documentation →\n[GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)\n",
       "climate_forcing": [
         "GFDL-MOM6-COBALT2"
       ]
@@ -4500,7 +4495,7 @@
         "marine-fishery_global",
         "marine-fishery_regional"
       ],
-      "comment": "Input dataset documentation → [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/136/)",
+      "comment": "Input dataset documentation →\n[GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)\n",
       "climate_forcing": [
         "GFDL-MOM6-COBALT2"
       ]
@@ -4525,7 +4520,7 @@
         "marine-fishery_global",
         "marine-fishery_regional"
       ],
-      "comment": "Input dataset documentation → [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/136/)",
+      "comment": "Input dataset documentation →\n[GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)\n",
       "climate_forcing": [
         "GFDL-MOM6-COBALT2"
       ]

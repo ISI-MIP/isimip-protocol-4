@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://protocol.isimip.org/schema/schema/ISIMIP4a/OutputData/marine-fishery_global.yaml",
-  "commit": "1c2061f28757f411f8bba61a5ec27a8152a5cf6e",
+  "commit": "8de9dbd0214f64ca9dfb905a74f4b96adc5d5ba8",
   "type": "object",
   "required": [
     "specifiers"
@@ -59,34 +59,34 @@
         "variable": {
           "type": "string",
           "enum": [
-            "cp30cm",
-            "cd30cm",
-            "bp30to90cm",
-            "cp30to90cm",
-            "bd90cm",
-            "tpb",
-            "tdc",
-            "tcblog10",
             "bp30cm",
-            "bp90cm",
-            "tclog10",
-            "tpc",
-            "cd30to90cm",
-            "bd30cm",
+            "tdc",
             "tcb",
-            "cp90cm",
-            "tc",
+            "bp30to90cm",
             "bd30to90cm",
             "tdb",
-            "cd90cm"
+            "bp90cm",
+            "cp30to90cm",
+            "tclog10",
+            "bd90cm",
+            "cp90cm",
+            "cd30to90cm",
+            "cd90cm",
+            "tc",
+            "tpc",
+            "cd30cm",
+            "tpb",
+            "bd30cm",
+            "tcblog10",
+            "cp30cm"
           ]
         },
         "region": {
           "type": "string",
           "enum": [
-            "along-track",
+            "europe",
             "global",
-            "europe"
+            "along-track"
           ]
         },
         "resolution": {
@@ -98,14 +98,14 @@
         "time_step": {
           "type": "string",
           "enum": [
-            "6hr",
-            "3hr",
+            "daily",
             "annual",
             "monthly",
-            "daily",
+            "3hr",
             "fixed",
+            "2hr",
             "hourly",
-            "2hr"
+            "6hr"
           ]
         },
         "start_year": {
