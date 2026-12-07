@@ -101,6 +101,15 @@
   - ISIMIP4a
   - ISIMIP4b
 
+- specifier: gr4j-cemaneige-ceab
+  title: GR4J-CemaNeige-CEAB
+  primary_sector: water_global
+  sectors:
+    - water_global
+  simulation_rounds:
+  - ISIMIP4a
+  - ISIMIP4b
+
 - specifier: noah-mp
   title: Noah-MP
   primary_sector: water_global
