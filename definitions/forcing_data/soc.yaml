@@ -4,7 +4,10 @@
   status: mandatory
   doi:
     ISIMIP4a:
+    - https://doi.org/10.48364/ISIMIP.683762.1
     ISIMIP4b:
+    - https://doi.org/10.48364/ISIMIP.683762.1
+    - https://doi.org/10.48364/ISIMIP.289198
   path:
     ISIMIP4a:
     - ISIMIP4a/InputData/socioeconomic/population/histsoc/
@@ -27,7 +30,10 @@
   status: mandatory
   doi:
     ISIMIP4a:
+    - https://doi.org/10.48364/ISIMIP.121809
     ISIMIP4b:
+    - https://doi.org/10.48364/ISIMIP.121809
+    - https://doi.org/10.48364/ISIMIP.788503
   path:
     ISIMIP4a:
     - ISIMIP4a/InputData/socioeconomic/gdp/histsoc/
@@ -52,7 +58,10 @@
   status: mandatory
   doi:
     ISIMIP4a:
+    - https://doi.org/10.48364/ISIMIP.613225
     ISIMIP4b:
+    - https://doi.org/10.48364/ISIMIP.613225
+    - https://doi.org/10.48364/ISIMIP.341648
   path:
     ISIMIP4a:
     - ISIMIP4a/InputData/socioeconomic/fixed-assets/histsoc/
@@ -74,7 +83,10 @@
   status: mandatory
   doi:
     ISIMIP4a:
+    - https://doi.org/10.48364/ISIMIP.764251
     ISIMIP4b:
+    - https://doi.org/10.48364/ISIMIP.764251
+    - https://doi.org/10.48364/ISIMIP.516981
   path:
     ISIMIP4a:
     - ISIMIP4a/InputData/socioeconomic/landuse/histsoc/
@@ -115,7 +127,10 @@
   status: optional
   doi:
     ISIMIP4a:
+    - https://doi.org/10.48364/ISIMIP.780991
     ISIMIP4b:
+    - https://doi.org/10.48364/ISIMIP.780991
+    - https://doi.org/10.48364/ISIMIP.856106
   path:
     ISIMIP4a:
     - ISIMIP4a/InputData/socioeconomic/wood_harvesting/histsoc/
@@ -147,7 +162,10 @@
   status: optional
   doi:
     ISIMIP4a:
+    - https://doi.org/10.48364/ISIMIP.958314
     ISIMIP4b:
+    - https://doi.org/10.48364/ISIMIP.958314
+    - https://doi.org/10.48364/ISIMIP.891462
   path:
     ISIMIP4a:
     - ISIMIP4a/InputData/socioeconomic/land-transformation/histsoc/
@@ -185,7 +203,10 @@
   status: mandatory
   doi:
     ISIMIP4a:
+    - https://doi.org/10.48364/ISIMIP.566472
     ISIMIP4b:
+    - https://doi.org/10.48364/ISIMIP.566472
+    - https://doi.org/10.48364/ISIMIP.210904
   path:
     ISIMIP4a:
     - ISIMIP4a/InputData/socioeconomic/n-fertilizer/histsoc/
@@ -224,7 +245,10 @@
   status: optional
   doi:
     ISIMIP4a:
+    - https://doi.org/10.48364/ISIMIP.255293
     ISIMIP4b:
+    - https://doi.org/10.48364/ISIMIP.255293
+    - https://doi.org/10.48364/ISIMIP.603098
   path:
     ISIMIP4a:
     - ISIMIP4a/InputData/socioeconomic/n-deposition/histsoc/
@@ -287,7 +311,10 @@
   status: under development
   doi:
     ISIMIP4a:
+    - https://doi.org/10.48364/ISIMIP.575719
     ISIMIP4b:
+    - https://doi.org/10.48364/ISIMIP.575719
+    - https://doi.org/10.48364/ISIMIP.729297
   path:
     ISIMIP4a: ISIMIP4a/InputData/socioeconomic/fishing/histsoc/
     ISIMIP4b: ISIMIP4b/InputData/socioeconomic/fishing/histsoc/
@@ -301,7 +328,10 @@
   status: optional
   doi:
     ISIMIP4a:
+    - https://doi.org/10.48364/ISIMIP.575719
     ISIMIP4b:
+    - https://doi.org/10.48364/ISIMIP.575719
+    - https://doi.org/10.48364/ISIMIP.729297
   path:
     ISIMIP4a:
     - ISIMIP4a/InputData/socioeconomic/reservoirs_dams/histsoc/
@@ -329,7 +359,6 @@
 - specifier: soc_pctlake
   group: soc-forcing
   title: Lake and reservoir surface area
-  status: optional
   doi:
     ISIMIP4a:
     ISIMIP4b:

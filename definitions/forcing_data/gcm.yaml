@@ -2,7 +2,7 @@
   group: gcm-forcing
   title: GCM-based atmospheric forcing
   status: mandatory
-  doi:
+  doi: https://doi.org/10.48364/ISIMIP.441185
   path:
   - ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/picontrol/
   - ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/esm-picontrol/
@@ -12,8 +12,10 @@
   - ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/esm-scen7-vl/
   - ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/scen7-h/
   - ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/esm-scen7-h/
-  comment: >-
-    Input dataset documentation → [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment)
+  comment: |
+    Input dataset documentation →
+    [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
+    [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
   simulation_rounds:
   - ISIMIP4b
   sectors:
@@ -111,7 +113,7 @@
   group: gcm-forcing
   title: Atmospheric CO₂ concentration
   status: mandatory
-  doi:
+  doi: https://doi.org/10.48364/ISIMIP.219833
   path:
   - ISIMIP4b/InputData/climate/atmosphere_composition/co2/picontrol/
   - ISIMIP4b/InputData/climate/atmosphere_composition/co2/historical/
@@ -142,7 +144,7 @@
   group: gcm-forcing
   title: Atmospheric CH₄ concentration
   status: mandatory
-  doi:
+  doi: https://doi.org/10.48364/ISIMIP.219833
   path:
   - ISIMIP4b/InputData/climate/atmosphere_composition/ch4/picontrol/
   - ISIMIP4b/InputData/climate/atmosphere_composition/ch4/historical/

@@ -1,7 +1,7 @@
 - specifier: ec-earth3-esm-1-1
   title: EC-Earth3-ESM-1-1
   priority: 1
-  url: https://www.isimip.org/gettingstarted/input-data-bias-adjustment
+  url: https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/
   simulation_rounds:
   - ISIMIP4b
   products:
@@ -20,7 +20,7 @@
 - specifier: ukesm1-3-ll
   title: UKESM1-3-LL
   priority: 1
-  url: https://www.isimip.org/gettingstarted/input-data-bias-adjustment
+  url: https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/
   simulation_rounds:
   - ISIMIP4b
   products:

@@ -5,7 +5,7 @@
     [GSWP3](https://doi.org/10.20783/DIAS.501) (1901-1939),
     [ERA5](https://doi.org/10.1002/qj.3803) (1940-2025)
   priority: 1
-  url: https://www.isimip.org/gettingstarted/input-data-bias-adjustment
+  url: https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/217/
   simulation_rounds:
   - ISIMIP4a
   products:
@@ -41,7 +41,7 @@
   sources: >
     GFDL-MOM6, COBALTv2
   priority: 1
-  url: https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136
+  url: https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/
   simulation_rounds:
   - ISIMIP4a
   products:

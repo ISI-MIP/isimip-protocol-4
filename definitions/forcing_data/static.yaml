@@ -2,7 +2,7 @@
   group: static-forcing
   title: Geographical lakes input data
   status: optional
-  doi:
+  doi: https://doi.org/10.48364/ISIMIP.609900.1
   path:
     ISIMIP4a: ISIMIP4a/InputData/geo_conditions/lakes/
     ISIMIP4b: ISIMIP4b/InputData/geo_conditions/lakes/
@@ -19,7 +19,7 @@
   group: static-forcing
   title: Drainage direction map for river routing
   status: optional
-  doi:
+  doi: https://doi.org/10.48364/ISIMIP.865475
   path:
     ISIMIP4a: ISIMIP4a/InputData/geo_conditions/river_routing/
     ISIMIP4b: ISIMIP4b/InputData/geo_conditions/river_routing/
@@ -42,7 +42,7 @@
   group: static-forcing
   title: Soil data
   status: optional
-  doi:
+  doi: https://doi.org/10.48364/ISIMIP.942125
   path:
     ISIMIP4a: ISIMIP4a/InputData/geo_conditions/soil/
     ISIMIP4b: ISIMIP4b/InputData/geo_conditions/soil/
@@ -67,7 +67,7 @@
   group: static-forcing
   title: Land-sea mask
   status: optional
-  doi:
+  doi: https://doi.org/10.48364/ISIMIP.822294
   path:
     ISIMIP4a: ISIMIP4a/InputData/geo_conditions/landseamask/
     ISIMIP4b: ISIMIP4b/InputData/geo_conditions/landseamask/
@@ -92,10 +92,7 @@
 - specifier: static-ocean
   group: static-forcing
   title: Static ocean properties
-  status: optional
-  path:
-    ISIMIP4a: ISIMIP4a/InputData/geo_conditions/ocean/
-    ISIMIP4b: ISIMIP4b/InputData/geo_conditions/ocean/
+  status: under construction
   sectors:
   - marine-fishery_global
   - marine-fishery_regional
@@ -111,7 +108,7 @@
   group: static-forcing
   title: Country masks
   status: optional
-  doi:
+  doi: https://doi.org/10.48364/ISIMIP.124766
   path:
     ISIMIP4a: ISIMIP4a/InputData/geo_conditions/countrymasks/
     ISIMIP4b: ISIMIP4b/InputData/geo_conditions/countrymasks/

@@ -90,7 +90,7 @@
   group: counterclim-forcing
   title: Atmospheric CO₂ concentration
   status: mandatory
-  doi:
+  doi: https://doi.org/10.48364/ISIMIP.219833
   path: ISIMIP4a/InputData/climate/atmosphere_composition/counterclim/
   comment: >-
     We provide files containing a constant value of 296.13ppm for the CO₂ concentration
@@ -121,7 +121,7 @@
   group: counterclim-forcing
   title: Atmospheric CH₄ concentration
   status: mandatory
-  doi:
+  doi: https://doi.org/10.48364/ISIMIP.219833
   path: ISIMIP4a/InputData/climate/atmosphere_composition/counterclim/
   comment: >-
     We provide files containing a constant value of 928.80 ppb for the CH₄ concentration

@@ -2,7 +2,7 @@
   group: obsclim-forcing
   title: Standard observation-based atmospheric climate forcing
   status: mandatory
-  doi:
+  doi: https://doi.org/10.48364/ISIMIP.441185
   path: ISIMIP4a/InputData/climate/atmosphere/obsclim/global/
   comment: >-
     Input dataset documentation → [GSWP3-ERA5](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/)
@@ -129,7 +129,7 @@
   group: obsclim-forcing
   title: Atmospheric CO₂ concentration
   status: mandatory
-  doi:
+  doi: https://doi.org/10.48364/ISIMIP.219833
   path: ISIMIP4a/InputData/climate/atmosphere_composition/obsclim/
   comment: >-
     Input dataset documentation → [Globally averaged CO₂ and CH₄ annual data](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/).
@@ -159,7 +159,7 @@
   group: obsclim-forcing
   title: Atmospheric CH₄ concentration
   status: mandatory
-  doi:
+  doi: https://doi.org/10.48364/ISIMIP.219833
   path: ISIMIP4a/InputData/climate/atmosphere_composition/obsclim/
   comment: >-
     Input dataset documentation → [Globally averaged CO₂ and CH₄ annual data](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/).
