@@ -1,0 +1,26 @@
+path: >-
+  (?P<simulation_round>(ISIMIP4b))
+  /(?P<product>(InputData))
+  /(?P<category>(climate))
+  /(?P<subcategory>(lightning))
+  /(?P<climate_scenario>(?:esm-)?(?:picontrol|hist(?:orical)?|scen7-(?:vl|h)|vl|h))
+
+dataset: >-
+  (?P<climate_forcing>[a-z0-9-]+)
+  _(?P<ensemble_member>[a-z0-9]+)
+  _(?P<climate_scenario>[a-z0-9-]+)
+  _(?P<climate_variable>[a-z]+)
+  _(?P<region>(global))
+  _(?P<resolution>[a-z0-9]+)
+  _(?P<time_step>(daily|monthly))
+
+file: >-
+  (?P<climate_forcing>[a-z0-9-]+)
+  _(?P<ensemble_member>[a-z0-9]+)
+  _(?P<climate_scenario>[a-z0-9-]+)
+  _(?P<climate_variable>[a-z]+)
+  _(?P<region>(global))
+  _(?P<resolution>[a-z0-9]+)
+  _(?P<time_step>(daily|monthly))
+  _(?P<start_year>\d{4})
+  _(?P<end_year>\d{4})

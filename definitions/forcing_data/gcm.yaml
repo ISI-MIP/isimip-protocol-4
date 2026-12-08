@@ -57,8 +57,11 @@
   - ISIMIP4b/InputData/climate/lightning/esm-hist/
   - ISIMIP4b/InputData/climate/lightning/esm-scen7-vl/
   - ISIMIP4b/InputData/climate/lightning/esm-scen7-h/
-  comment: >-
+  comment: |
     Varying lightning according to climate change.
+
+    Input dataset documentation →
+    [Lightning](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/218/)
   simulation_rounds:
   - ISIMIP4b
   sectors:
