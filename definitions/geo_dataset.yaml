@@ -9,7 +9,7 @@
     long_name: land-sea mask
     units: '1'
   comment: >-
-    Input dataset documentation → [Land-sea mask](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/41).
+    Documentation → [Land-sea mask](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/41).
   sectors:
   - agriculture
   - biodiversity
@@ -40,7 +40,7 @@
     long_name: land-sea mask
     units: '1'
   comment: >-
-    Input dataset documentation → [Land-sea mask](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/41).
+    Documentation → [Land-sea mask](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/41).
     Same as **landseamask** but without Antarctica.
   sectors:
   - agriculture
@@ -72,7 +72,7 @@
     long_name: land-sea mask
     units: '1'
   comment: >-
-    Input dataset documentation → [Land-sea mask](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/41).
+    Documentation → [Land-sea mask](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/41).
     This is the generic land-sea mask from ISIMIP2b that is to be used for global
     water simulations in ISIMIP4. It marks more grid cells as land than **landseamask**.
     Over those additional land cells, the climate data that are based on W5E5 (GSWP3-W5E5
@@ -265,7 +265,7 @@
     long_name: Soil texture
     units: ''
   comment: >-
-    Input dataset documentation → [Soil data (gswp3_hwsd)](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/138/).
+    Documentation → [Soil data (gswp3_hwsd)](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/138/).
   sectors:
   - agriculture
   - biodiversity
@@ -345,7 +345,7 @@
     long_name: flag for valid soils (issoil)
     units: ''
   comment: >-
-    Input dataset documentation → [Soil data (hwsd_soil_data_all_land, hwsd_soil_data_on_cropland)](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/138/). Provided by the AgMIP project.
+    Documentation → [Soil data (hwsd_soil_data_all_land, hwsd_soil_data_on_cropland)](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/138/). Provided by the AgMIP project.
   sectors:
   - agriculture
   - biodiversity
@@ -425,7 +425,7 @@
     long_name: flag for valid soils (issoil)
     units: ''
   comment: >-
-    Input dataset documentation → [Soil data (hwsd_soil_data_all_land, hwsd_soil_data_on_cropland)](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/138/). Provided by the AgMIP project.
+    Documentation → [Soil data (hwsd_soil_data_all_land, hwsd_soil_data_on_cropland)](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/138/). Provided by the AgMIP project.
   sectors:
   - agriculture
   - biodiversity
@@ -456,7 +456,7 @@
     long_name: basin number
     units: value
   comment: >-
-    Input dataset documentation → [River-routing network](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/20/).
+    Documentation → [River-routing network](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/20/).
   sectors:
   - agriculture
   - biomes
@@ -485,7 +485,7 @@
     long_name: flow direction
     units: value
   comment: >-
-    Input dataset documentation → [River-routing network](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/20/).
+    Documentation → [River-routing network](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/20/).
   sectors:
   - agriculture
   - biomes
@@ -514,7 +514,7 @@
     long_name: slope
     units: value
   comment: >-
-    Input dataset documentation → [River-routing network](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/20/).
+    Documentation → [River-routing network](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/20/).
   sectors:
   - agriculture
   - biomes

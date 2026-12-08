@@ -18,18 +18,20 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: expc
   long_name: Downward Flux of Particulate Organic Carbon
@@ -53,18 +55,20 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: intpoc
   long_name: Particulate Organic Carbon Content
@@ -86,18 +90,20 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: intpp
   long_name: Primary Organic Carbon Production by All Types of Phytoplankton
@@ -119,18 +125,20 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: intppdiat
   long_name: Net Primary Organic Carbon Production by Diatoms
@@ -152,18 +160,20 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: intppdiaz
   long_name: Net Primary Mole Productivity of Carbon by Diazotrophs
@@ -185,18 +195,20 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: intpppico
   long_name: Net Primary Mole Productivity of Carbon by Picophytoplankton
@@ -221,18 +233,20 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: intppmisc
   long_name: Net Primary Organic Carbon Production by Other Phytoplankton
@@ -257,18 +271,20 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: mlotstmax
   long_name: Maximum Ocean Mixed Layer Thickness Defined by Sigma T
@@ -290,18 +306,20 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: mlotst
   long_name: Maximum Ocean Mixed Layer Thickness Defined by Sigma T
@@ -329,18 +347,20 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: o2
   long_name: Dissolved Oxygen Concentration
@@ -366,18 +386,20 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: ph
   long_name: pH
@@ -403,18 +425,20 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: phyc
   long_name: Phytoplankton Carbon Concentration
@@ -439,18 +463,20 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: phydiat
   long_name: Mole Concentration of Diatoms expressed as Carbon in sea water
@@ -475,18 +501,20 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: phydiaz
   long_name: Mole Concentration of Diazotrophs Expressed as Carbon in Sea Water
@@ -511,18 +539,20 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: phypico
   long_name: Mole Concentration of Picophytoplankton Expressed as Carbon in Sea Water
@@ -547,18 +577,20 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: phymisc
   long_name: Mole Concentration of Miscellaneous Phytoplankton expressed as Carbon
@@ -584,18 +616,20 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: rsntds
   long_name: Net Downward Shortwave Radiation at Sea Water Surface
@@ -620,18 +654,20 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: siconc
   long_name: Sea Ice Area Fraction
@@ -656,18 +692,20 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: so
   long_name: Sea Water Salinity
@@ -693,18 +731,20 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: sos
   long_name: Sea Water Salinity at Surface
@@ -723,18 +763,20 @@
   - health
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: thetao
   long_name: Sea Water Potential Temperature
@@ -757,18 +799,20 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: thkcello
   long_name: Ocean Model Cell Thickness
@@ -790,18 +834,20 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: tob
   long_name: Sea Water Potential Temperature at Sea Floor
@@ -823,18 +869,20 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: tos
   long_name: Sea Surface Temperature
@@ -858,18 +906,20 @@
   - health
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: uo
   long_name: Sea Water X Velocity
@@ -891,18 +941,20 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: vo
   long_name: Sea Water Y Velocity
@@ -924,18 +976,20 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: wo
   long_name: Sea Water Z Velocity
@@ -958,18 +1012,20 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: zmeso
   long_name: Mole Concentration of Mesozooplankton expressed as Carbon in sea water
@@ -994,18 +1050,20 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: zmicro
   long_name: Mole Concentration of Microzooplankton expressed as Carbon in sea water
@@ -1030,18 +1088,20 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: zooc
   long_name: Zooplankton Carbon Concentration
@@ -1066,15 +1126,17 @@
   - marine-fishery_regional
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/)
+      Documentation →
+      [GFDL-MOM6-COBALT2](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/136/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   climate_forcing:
     ISIMIP4a:
     - GFDL-MOM6-COBALT2
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR

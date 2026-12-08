@@ -12,7 +12,8 @@
   sectors:
   - fire
   comment: |
-    Input dataset documentation → [Lightning](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/135/)
+    Documentation →
+    [Lightning](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/135/).
 
 - specifier: flashrate
   long_name: Future flash rate
@@ -23,8 +24,8 @@
   resolution: 0.5° grid
   path: ISIMIP4b/InputData/climate/lightning/<climate-scenario>/<climate-forcing>_r1i1p1f1_<climate-scenario>_flashrate_30arcmin_global_monthly_<start_year>_<end_year>.nc
   comment: |
-    Input dataset documentation →
-    [Lightning](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/218/)
+    Documentation →
+    [Lightning](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/218/).
   simulation_rounds:
   - ISIMIP4b
   sectors:

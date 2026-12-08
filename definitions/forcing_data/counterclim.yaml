@@ -77,9 +77,8 @@
   status: mandatory
   doi:
   path: ISIMIP4a/InputData/climate/sealevel/counterclim/
-  comment: >-
-    Detrended version of the **obsclim** hourly coastal water levels. Input dataset
-    documentation → [Coastal water levels](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/).
+  comment: |
+    Detrended version of the **obsclim** hourly coastal water levels.
   simulation_rounds:
   - ISIMIP4a
   sectors:

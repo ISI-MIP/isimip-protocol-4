@@ -10,12 +10,13 @@
     ISIMIP4b: ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/<climate-scenario>/<climate-forcing>/<climate-forcing>_r1i1p1f1_w5e5_<climate-scenario>_hurs_global_30arcmin_daily_<start_year>_<end_year>.nc
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GSWP3-ERA5](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/217/)
+      Documentation →
+      [GSWP3-ERA5](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/217/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   sectors:
   - agriculture
   - biodiversity
@@ -42,6 +43,7 @@
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: huss
   long_name: Near-Surface Specific Humidity
@@ -55,12 +57,13 @@
     ISIMIP4b: ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/<climate-scenario>/<climate-forcing>/<climate-forcing>_r1i1p1f1_w5e5_<climate-scenario>_huss_global_30arcmin_daily_<start_year>_<end_year>.nc
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GSWP3-ERA5](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/217/)
+      Documentation →
+      [GSWP3-ERA5](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/217/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   sectors:
   - agriculture
   - biodiversity
@@ -87,6 +90,7 @@
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: pr
   long_name: Precipitation
@@ -101,12 +105,13 @@
     ISIMIP4b: ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/<climate-scenario>/<climate-forcing>/<climate-forcing>_r1i1p1f1_w5e5_<climate-scenario>_pr_global_30arcmin_daily_<start_year>_<end_year>.nc
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GSWP3-ERA5](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/217/)
+      Documentation →
+      [GSWP3-ERA5](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/217/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   sectors:
   - agriculture
   - biodiversity
@@ -133,6 +138,7 @@
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: prsn
   long_name: Snowfall Flux
@@ -146,12 +152,13 @@
     ISIMIP4b: ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/<climate-scenario>/<climate-forcing>/<climate-forcing>_r1i1p1f1_w5e5_<climate-scenario>_prsn_global_30arcmin_daily_<start_year>_<end_year>.nc
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GSWP3-ERA5](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/217/)
+      Documentation →
+      [GSWP3-ERA5](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/217/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   sectors:
   - agriculture
   - biodiversity
@@ -178,6 +185,7 @@
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: ps
   long_name: Surface Air Pressure
@@ -191,12 +199,13 @@
     ISIMIP4b: ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/<climate-scenario>/<climate-forcing>/<climate-forcing>_r1i1p1f1_w5e5_<climate-scenario>_ps_global_30arcmin_daily_<start_year>_<end_year>.nc
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GSWP3-ERA5](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/217/)
+      Documentation →
+      [GSWP3-ERA5](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/217/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   sectors:
   - agriculture
   - biodiversity
@@ -223,6 +232,7 @@
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: rlds
   long_name: Surface Downwelling Longwave Radiation
@@ -236,12 +246,13 @@
     ISIMIP4b: ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/<climate-scenario>/<climate-forcing>/<climate-forcing>_r1i1p1f1_w5e5_<climate-scenario>_rlds_global_30arcmin_daily_<start_year>_<end_year>.nc
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GSWP3-ERA5](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/217/)
+      Documentation →
+      [GSWP3-ERA5](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/217/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   sectors:
   - agriculture
   - biodiversity
@@ -268,6 +279,7 @@
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: rsds
   long_name: Surface Downwelling Shortwave Radiation
@@ -282,12 +294,13 @@
     ISIMIP4b: ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/<climate-scenario>/<climate-forcing>/<climate-forcing>_r1i1p1f1_w5e5_<climate-scenario>_rsds_global_30arcmin_daily_<start_year>_<end_year>.nc
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GSWP3-ERA5](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/217/)
+      Documentation →
+      [GSWP3-ERA5](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/217/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   sectors:
   - agriculture
   - biodiversity
@@ -314,6 +327,7 @@
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: sfcwind
   long_name: Near-Surface Wind Speed
@@ -327,12 +341,13 @@
     ISIMIP4b: ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/<climate-scenario>/<climate-forcing>/<climate-forcing>_r1i1p1f1_w5e5_<climate-scenario>_sfcwind_global_30arcmin_daily_<start_year>_<end_year>.nc
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GSWP3-ERA5](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/217/)
+      Documentation →
+      [GSWP3-ERA5](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/217/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   sectors:
   - agriculture
   - biodiversity
@@ -359,6 +374,7 @@
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: tas
   long_name: Near-Surface Air Temperature
@@ -373,12 +389,13 @@
     ISIMIP4b: ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/<climate-scenario>/<climate-forcing>/<climate-forcing>_r1i1p1f1_w5e5_<climate-scenario>_tas_global_30arcmin_daily_<start_year>_<end_year>.nc
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GSWP3-ERA5](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/217/)
+      Documentation →
+      [GSWP3-ERA5](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/217/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   sectors:
   - agriculture
   - biodiversity
@@ -405,6 +422,7 @@
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: tasmax
   long_name: Daily Maximum Near-Surface Air Temperature
@@ -419,12 +437,13 @@
     ISIMIP4b: ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/<climate-scenario>/<climate-forcing>/<climate-forcing>_r1i1p1f1_w5e5_<climate-scenario>_tasmax_global_30arcmin_daily_<start_year>_<end_year>.nc
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GSWP3-ERA5](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/217/)
+      Documentation →
+      [GSWP3-ERA5](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/217/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   sectors:
   - agriculture
   - biodiversity
@@ -451,6 +470,7 @@
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: tasmin
   long_name: Daily Minimum Near-Surface Air Temperature
@@ -465,12 +485,13 @@
     ISIMIP4b: ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/<climate-scenario>/<climate-forcing>/<climate-forcing>_r1i1p1f1_w5e5_<climate-scenario>_tasmin_global_30arcmin_daily_<start_year>_<end_year>.nc
   comment:
     ISIMIP4a: |
-      Input dataset documentation →
-      [GSWP3-ERA5](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/217/)
+      Documentation →
+      [GSWP3-ERA5](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/217/).
     ISIMIP4b: |
-      Input dataset documentation →
-      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+      Documentation →
+      [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+      [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+      [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   sectors:
   - agriculture
   - biodiversity
@@ -497,6 +518,7 @@
     ISIMIP4b:
     - EC-Earth3-ESM-1-1
     - UKESM1-3-LL
+    - CanESM6-0-MR
 
 - specifier: hur
   products:

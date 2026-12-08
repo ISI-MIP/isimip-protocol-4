@@ -10,7 +10,7 @@
   path:
     ISIMIP4a: ISIMIP4a/InputData/climate/sealevel/<climate-scenario>/global/<time_step>/historical/HCC/hcc_<climate-scenario>_geocentricwaterlevel_global_<start_year>(_<end_year>).nc
   comment:
-    ISIMIP4a: Input dataset documentation → [Coastal water levels](https://www.isimip.org/gettingstarted/input-data-bias-adjustment)
+    ISIMIP4a: Documentation → [Coastal water levels](https://www.isimip.org/gettingstarted/input-data-bias-adjustment).
   simulation_rounds:
   - ISIMIP4a
   sectors:
@@ -29,7 +29,7 @@
   path:
     ISIMIP4a: ISIMIP4a/InputData/climate/sealevel/<climate-scenario>/global/<time_step>/historical/HCC/hcc_<climate-scenario>_waterlevel_global_<start_year>(_<end_year>).nc
   comment:
-    ISIMIP4a: Input dataset documentation → [Coastal water levels](https://www.isimip.org/gettingstarted/input-data-bias-adjustment)
+    ISIMIP4a: Documentation → [Coastal water levels](https://www.isimip.org/gettingstarted/input-data-bias-adjustment).
   simulation_rounds:
   - ISIMIP4a
   sectors:

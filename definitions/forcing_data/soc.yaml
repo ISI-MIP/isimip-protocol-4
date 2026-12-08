@@ -20,7 +20,7 @@
     - ISIMIP4b/InputData/socioeconomic/population/ssp1vlsoc-noadapt/
     - ISIMIP4b/InputData/socioeconomic/population/ssp3hsoc-noadapt/
   comment: >-
-    Input dataset documentation →
+    Documentation →
     [National Population](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/210/),
     [Gridded Population](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/209/).
 
@@ -46,7 +46,7 @@
     - ISIMIP4b/InputData/socioeconomic/gdp/ssp1vlsoc-noadapt/
     - ISIMIP4b/InputData/socioeconomic/gdp/ssp3hsoc-noadapt/
   comment: >-
-    Input dataset documentation →
+    Documentation →
     [National GDP](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/213/),
     [Gridded GDP](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/212/),
     [National GDP Per Capita](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/215/),
@@ -74,8 +74,8 @@
     - ISIMIP4b/InputData/socioeconomic/fixed-assets/ssp1vlsoc-noadapt/
     - ISIMIP4b/InputData/socioeconomic/fixed-assets/ssp3hsoc-noadapt/
   comment: >-
-    Input dataset documentation →
-    [Fixed Assets](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/211/)
+    Documentation →
+    [Fixed Assets](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/211/).
 
 - specifier: soc_land_use
   group: soc-forcing
@@ -99,7 +99,7 @@
     - ISIMIP4b/InputData/socioeconomic/landuse/ssp1vlsoc-noadapt/
     - ISIMIP4b/InputData/socioeconomic/landuse/ssp3hsoc-noadapt/
   comment: >-
-    Input dataset documentation →
+    Documentation →
       [Land Use 5crops](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/205/),
       [Land Use 15crops](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/208/).
   sectors:
@@ -143,7 +143,7 @@
     - ISIMIP4b/InputData/socioeconomic/wood_harvesting/ssp1vlsoc-noadapt/
     - ISIMIP4b/InputData/socioeconomic/wood_harvesting/ssp3hsoc-noadapt/
   comment: >-
-    Input dataset documentation →
+    Documentation →
     [Gridded Wood Harvesting](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/206/),
     [National Wood Harvesting](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/207/).
   sectors:
@@ -178,7 +178,7 @@
     - ISIMIP4b/InputData/socioeconomic/land-transformation/ssp1vlsoc-noadapt/
     - ISIMIP4b/InputData/socioeconomic/land-transformation/ssp3hsoc-noadapt/
   comment: >-
-    Input dataset documentation →
+    Documentation →
     [Land Transformation](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/196/).
   sectors:
   - agriculture
@@ -219,7 +219,7 @@
     - ISIMIP4b/InputData/socioeconomic/n-fertilizer/ssp1vlsoc-noadapt/
     - ISIMIP4b/InputData/socioeconomic/n-fertilizer/ssp3hsoc-noadapt/
   comment: >-
-    Input dataset documentation →
+    Documentation →
     [N-Fertilizer 5crops](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/203/),
     [N-Fertilizer 15crops](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/204/).
   sectors:
@@ -261,7 +261,7 @@
     - ISIMIP4b/InputData/socioeconomic/n-deposition/ssp1vlsoc-noadapt/
     - ISIMIP4b/InputData/socioeconomic/n-deposition/ssp3hsoc-noadapt/
   comment: |
-    Input dataset documentation →
+    Documentation →
     [N-Deposition](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/195/).
   sectors:
   - agriculture
@@ -342,10 +342,10 @@
     - ISIMIP4b/InputData/socioeconomic/reservoirs_dams/ssp3hsoc-noadapt/
   comment:
     ISIMIP4a: >-
-      Input dataset documentation →
+      Documentation →
       [Historical Reservoirs and Dams](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/201/).
     ISIMIP4b: >-
-      Input dataset documentation →
+      Documentation →
       [Historical Reservoirs and Dams](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/201/),
       [Future Reservoirs and Dams](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/202/).
   sectors:
@@ -369,9 +369,9 @@
     - ISIMIP4b/InputData/socioeconomic/lakes/histsoc/
   comment:
     ISIMIP4a: >-
-      Input dataset documentation → [Lake area fraction](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/).
+      Documentation → [Lake area fraction](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/).
     ISIMIP4b: >-
-      Input dataset documentation → [Lake area fraction](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/).
+      Documentation → [Lake area fraction](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/).
   sectors:
   - agriculture
   - biomes

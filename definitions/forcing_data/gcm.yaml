@@ -13,9 +13,10 @@
   - ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/scen7-h/
   - ISIMIP4b/InputData/climate/atmosphere/bias-adjusted/global/daily/esm-scen7-h/
   comment: |
-    Input dataset documentation →
-    [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/)
-    [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/)
+    Documentation →
+    [EC-Earth3-ESM-1-1](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/223/),
+    [UKESM1-3-LL](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/221/),
+    [CanESM6-0-MR](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/224/).
   simulation_rounds:
   - ISIMIP4b
   sectors:
@@ -60,8 +61,8 @@
   comment: |
     Varying lightning according to climate change.
 
-    Input dataset documentation →
-    [Lightning](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/218/)
+    Documentation →
+    [Lightning](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/218/).
   simulation_rounds:
   - ISIMIP4b
   sectors:
