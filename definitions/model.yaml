@@ -41,6 +41,7 @@
   primary_sector: lakes_global
   sectors:
     - lakes_global
+    - lakes_local
   simulation_rounds:
   - ISIMIP4a
   - ISIMIP4b

@@ -1,0 +1,19 @@
+- specifier: grid
+  header: ":cell_methods = \"area: mean\";"
+  description: |
+    This form should be used, if the reference are is the geometric extend of the cell.
+
+- specifier: land
+  header: ":cell_methods = \"area: mean where land\";"
+  description: |
+    `land` should be used for `landfrac` or `contfrac` or any variable concerning the land mass.
+
+- specifier: vegetation
+  header: ":cell_methods = \"area: mean where vegitation\";"
+  description: |
+    `vegetation` should be used for `pft-<pft>` or any variable concerning vegetation.
+
+- specifier: land_ice
+  header: ":cell_methods = \"area: mean where land_ice\";"
+  description: |
+    `land_ice` should be used with `icefrac` or any variables concerning ice coverage on land.

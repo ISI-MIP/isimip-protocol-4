@@ -3,6 +3,7 @@ import PropTypes from 'prop-types'
 
 import { definitions, useConfig } from '../store'
 
+import AreaTypeTable from './tables/AreaTypeTable'
 import BiasAdjustmentTable from './tables/BiasAdjustmentTable'
 import ClimateForcingTable from './tables/ClimateForcingTable'
 import CropTable from './tables/CropTable'
@@ -52,6 +53,8 @@ const Table = ({ identifier, caption }) => {
   }
 
   switch (identifier) {
+    case 'area_type':
+      return <AreaTypeTable {...props} />
     case 'bias_adjustment':
       return <BiasAdjustmentTable {...props} />
     case 'climate_forcing':
