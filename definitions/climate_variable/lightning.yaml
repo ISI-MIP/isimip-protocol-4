@@ -16,13 +16,13 @@
     [Lightning](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/135/).
 
 - specifier: flashrate
-  long_name: Future flash rate
+  long_name: Lightning Flash Rate
   group: lightning
   mandatory: true
   units: km-2 d-1
   frequency: monthly
   resolution: 0.5° grid
-  path: ISIMIP4b/InputData/climate/lightning/<climate-scenario>/<climate-forcing>_r1i1p1f1_<climate-scenario>_flashrate_30arcmin_global_monthly_<start_year>_<end_year>.nc
+  path: ISIMIP4b/InputData/climate/lightning/<climate-scenario>/<climate-forcing>_r1i1p1f1_<climate-scenario>_flashrate_global_30arcmin_monthly_<start_year>_<end_year>.nc
   comment: |
     Documentation →
     [Lightning](https://www.isimip.org/gettingstarted/input-data-bias-adjustment/details/218/).
@@ -33,3 +33,4 @@
   climate_forcing:
   - EC-Earth3-ESM-1-1
   - UKESM1-3-LL
+  - CanESM6-0-MR
