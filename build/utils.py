@@ -60,13 +60,37 @@ def get_specifier_list(row):
 
 
 def get_sector_model_paths(definitions, path):
-    # yield the model specific paths only for the primary sector of the model,
-    # so that the files for each model are written only once
     parts = path.with_suffix('').parts
-    if len(parts) == 4 and parts[2] == 'OutputData':
-        sector = parts[3]
-        for model_definition in filter(lambda d: d.get('primary_sector') == sector, definitions['model']):
-            yield Path(*parts[:-1], model_definition['title'])
+    if len(parts) == 4:
+        root, simulation_round, product, sector = parts
+        if product == 'OutputData':
+            for model_definition in filter(lambda d: d.get('primary_sector') == sector, definitions['model']):
+                yield Path(root, simulation_round, product, model_definition['title'])
+
+
+def get_sector_model_pattern_dict(definitions, model_path, link_path, pattern_dict):
+    _, simulation_round, product, model = model_path.parts
+    model_definition = next(d for d in definitions['model'] if d['title'] == model)
+
+    return {
+        **pattern_dict,
+        'links': {
+            'path': link_path,
+            'items': [
+                {
+                    'specifiers': {'sector': sector},
+                    'filter': {
+                        'variable': [
+                            specifier
+                            for row in filter_rows(definitions['variable'], simulation_round, product, sector=sector)
+                            for specifier in get_specifier_list(row)
+                        ]
+                    },
+                }
+                for sector in model_definition['sectors']
+            ],
+        },
+    }
 
 
 def filter_rows(rows, simulation_round, product, category=None, sector=None):

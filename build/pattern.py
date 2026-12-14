@@ -1,7 +1,15 @@
 import re
 from pathlib import Path
 
-from utils import get_commit_hash, get_sector_model_paths, read_definitions, read_yaml_file, setup_logs, write_json
+from utils import (
+    get_commit_hash,
+    get_sector_model_paths,
+    get_sector_model_pattern_dict,
+    read_definitions,
+    read_yaml_file,
+    setup_logs,
+    write_json,
+)
 
 setup_logs()
 
@@ -22,6 +30,8 @@ def main():
             /(?P<model>[A-Za-z0-9-+._]+)
             /(?P<climate_forcing>[a-z0-9-]+)
             /(?P<period>[a-z0-9-_]+)"""
+
+        default_link_path = '{simulation_round}/{product}/{sector}/{model}/{climate_forcing}/{period}'
 
         path_pattern = pattern.get('path', default_path_pattern) + '$'
         dataset_pattern = '^' + pattern['dataset']
@@ -45,9 +55,11 @@ def main():
         # write pattern as json
         write_json(Path('output', pattern_path).with_suffix('.json'), pattern_dict)
 
-        # write model specific patterns
+        # write model specific patterns, with links for all sectors of the model
         for model_path in get_sector_model_paths(definitions, pattern_path):
-            write_json(Path('output', model_path).with_suffix('.json'), pattern_dict)
+            link_path = pattern.get('link_path', default_link_path)
+            model_pattern_dict = get_sector_model_pattern_dict(definitions, model_path, link_path, pattern_dict)
+            write_json(Path('output', model_path).with_suffix('.json'), model_pattern_dict)
 
 
 if __name__ == '__main__':
