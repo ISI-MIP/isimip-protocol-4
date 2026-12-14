@@ -60,10 +60,12 @@ def get_specifier_list(row):
 
 
 def get_sector_model_paths(definitions, path):
+    # yield the model specific paths only for the primary sector of the model,
+    # so that the files for each model are written only once
     parts = path.with_suffix('').parts
     if len(parts) == 4 and parts[2] == 'OutputData':
         sector = parts[3]
-        for model_definition in filter(lambda d: sector in d['sectors'], definitions['model']):
+        for model_definition in filter(lambda d: d.get('primary_sector') == sector, definitions['model']):
             yield Path(*parts[:-1], model_definition['title'])
 
 

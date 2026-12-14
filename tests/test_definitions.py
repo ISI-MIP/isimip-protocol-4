@@ -113,3 +113,10 @@ def test_nested_simulation_rounds():
                             # assert that all (both simulation_round_specifiers) are there
                             for simulation_round in simulation_rounds[1:]:
                                 assert simulation_round in value.keys(), row.get('specifier')
+
+
+def test_model_primary_sector():
+    for row in read_instance(Path('definitions').joinpath('model.yaml')):
+        # the primary_sector is needed to write the model specific pattern, schema and tree files
+        assert row.get('primary_sector'), row['specifier']
+        assert row['primary_sector'] in row.get('sectors', []), row['specifier']
